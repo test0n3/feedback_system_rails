@@ -1,0 +1,1 @@
+docker run -it --rm -v "$(pwd):/app" -w /app ruby:3.4.9 bash -c "gem install rails && rails new . --skip-bundle --skip-test --css=tailwind --devcontainer"
